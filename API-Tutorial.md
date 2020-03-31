@@ -6,6 +6,8 @@ This example will show how to do so. You need basic Java Knowledge and Bukkit Kn
 # Getting started
 Add AdminTools3 to your plugin (add the .jar file in eclipse and intellij)
 
+It is absolutely required that admintools runs on the target server as well!! You have to tell your users this as well, as there are people out there who don't know what "api" or "dependency" means!!!
+
 # Your own Module
 Each module has to `extends dev.wwst.admintools3.modules.Module`. Your IDE will tell you to create a constructor and the execute method.
 
