@@ -1,4 +1,4 @@
-#What are permissions
+# What are permissions
 Permissions are the way to control which player can do what. Bukkit/Spigot/Paper only have 2 groups by default: operators and other players.
 If you want to control which player can do what, you will need a permission system (e.g. LuckPerms).
 Learn more about Luckperms, how to install and use it, in their wiki: https://github.com/lucko/LuckPerms/wiki
@@ -6,7 +6,7 @@ Learn more about Luckperms, how to install and use it, in their wiki: https://gi
 All Permissions of AdminTools3 are in this permission list.
 With a permission system, you can choose freely what player can use what part of the plugin.
 
-#Permission list
+# Permission list
 To use /a or access modules directly, the player needs **admintools3.use**
 To use /pinfo, the player needs **admintools3.playerInfo**
 
