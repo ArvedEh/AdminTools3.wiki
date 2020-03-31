@@ -34,10 +34,15 @@ If you want to trace who used what module against who, leave this enabled.
 You can disable it if you want to, but then players will be able to disguise what they are doing by using the /a gui and just clicking on the modules.
 
 `module:`
+
   `[modulename]:`
+
     `cooldown: 0`
+
     `aliases:`
+
      `- alias1`
+
      `- alias2`
 
 This is where you can configure each module individually.
@@ -48,8 +53,11 @@ If no aliases are configured, the module only uses its own name.
 Example for aliases:
 
 `module:`
+
   `workbench:`
+
     `aliases:`
+
      `- wb`
 
 This means that the module workbench can be executed with
