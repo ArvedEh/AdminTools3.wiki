@@ -10,8 +10,8 @@ With a permission system, you can choose freely what player can use what part of
 To use /a or access modules directly, the player needs **admintools3.use**
 To use /pinfo, the player needs **admintools3.playerInfo**
 
-To use a module on himself OR others, the player needs **admintools3.module.<moduleName>**
-To use a module only on himself, the player needs **admintools3.module.<moduleName>.self**
+To use a module on himself OR others, the player needs **admintools3.module.[moduleName]**
+To use a module only on himself, the player needs **admintools3.module.%moduleName%.self**
 
 To avoid staff members punishing each other and for other purposes, there are some bypasses as well:
 * Cooldowns: We support custom cooldowns for all modules.
