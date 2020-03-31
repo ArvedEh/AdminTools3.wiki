@@ -18,6 +18,8 @@ Most of this information is given, in basic form, at the top of the config.yml f
 
 This is just a more detailed version of it.
 
+!!! WHEN UPDATING ADMINTOOLS, YOUR OLD config.yml GETS COPIED TO config_OLD_VERSION.yml, AND THE UPDATED VERSION GETS PASTED INTO config.yml. YOU HAVE TO CONFIGURE YOUR PLUGIN AGAIN ON EACH UPDATE !!!
+
 `language: en`
 If you want to use another translation, change this to the translation you want to use.
 For example: The german language file is called messages_de.yml, so you have to change "en" to "de".
@@ -61,9 +63,9 @@ This means that the module workbench can be executed with
 * /wb
 
 # Adding your own translation
-!!!! IMPORTANT: NEVER EDIT THE MESSAGES_XX.YML FILE THAT YOU USE DIRECTLY !!!!
+!!!! IMPORTANT: NEVER EDIT MESSAGES_EN.YML OR MESSAGES_DE.YML !!!!
 
-!!!! IT GETS OVERWRITTEN ON EACH SERVER START TO ENSURE THAT IT IS UP TO DATE AND HAS ALL KEYS !!!!
+!!!! THESE FILES GET OVERWRITTEN ON EACH SERVER START TO ENSURE THAT THEY ARE UP TO DATE AND HAVE ALL KEYS !!!!
 
 1. Shut your server down !!!
 2. Copy an existing message file, paste it and rename it to messages_XX.yml (you can use anything in XX)
