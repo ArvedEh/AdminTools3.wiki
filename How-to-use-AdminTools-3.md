@@ -1,8 +1,9 @@
-#How to use Admintools3
+# How to use Admintools3
 Admintools3 mainly consists of 2 parts: The modules and /pinfo
+
 A module is basically a feature, but as the name suggests, modules are modular so you can even include your own! (go to the API wiki page for that)
 
-#The Modules
+# The Modules
 With the command /a, you open the module gui.
 You can also use /admingui and /admintools
 
@@ -19,11 +20,12 @@ After you clicked (left or right), some modules might open a third page where yo
 
 That's it for the modules!
 
-#PlayerInfo (/pinfo <name>)
+# PlayerInfo (/pinfo <name>)
 You can get information about any player with the /pinfo command
 You can also use /playerinfo.
 
 The command will display some information, it includes name, displayname, uuid, health, foodbar, gamemode, and a link to the namemc page of this player by default, but you can edit this in the config.yml file (Take a look at the "configuring" page in the wiki to find out more)
 
 If you have an Economy system, e.g. EssentialsX, and the plugin Vault installed, this will also show the balance of the player.
+
 If you have the plugin PlaceholderAPI installed, you can use any placeholders from there you like in the messages (this also applies to all other messages, read more in the "configuring" page)
