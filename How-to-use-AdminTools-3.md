@@ -29,3 +29,13 @@ The command will display some information, it includes name, displayname, uuid, 
 If you have an Economy system, e.g. EssentialsX, and the plugin Vault installed, this will also show the balance of the player.
 
 If you have the plugin PlaceholderAPI installed, you can use any placeholders from there you like in the messages (this also applies to all other messages, read more in the "configuring" page)
+
+# AdminChat
+The Adminchat is a seperate chat that only people with the permission admintools3.adminchat.recieve can see.
+
+If you want to send a message to the adminchat, you need the permission admintools3.adminchat.send
+
+To send a message to the adminchat, you simply write @admin and then your message
+
+You can change the format of the messages and the prefix (@admin) to anything you like in the configuration.
+(take a look at the "configuring" page to find out more)
