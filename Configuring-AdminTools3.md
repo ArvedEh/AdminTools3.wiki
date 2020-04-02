@@ -35,6 +35,15 @@ If enabled, each time a player uses a module a message appears in the console an
 If you want to trace who used what module against who, leave this enabled.
 You can disable it if you want to, but then players will be able to disguise what they are doing by using the /a gui and just clicking on the modules.
 
+    adminchat:
+     format: "&c&lAC &7<&e%player%&7> &a%message%"
+     prefix: "@admin"
+
+The prefix of the adminchat is what your players have to write in front of there message to send it to the adminchat.
+The format is how the message will be displayed in the chat. %player% gets replaced with the name of the player who sent the message, %message% with the message (without the prefix).
+
+You can find more information about the Adminchat in the "How to use Admintools3" wiki page.
+
     module:
      [modulename]:
        cooldown: 0
