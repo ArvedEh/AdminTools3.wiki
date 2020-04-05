@@ -1,10 +1,10 @@
 # How to install
 This guide assumes a basic knowledge of files (downloading, moving, copying, renaming)
 
-1. You need a Minecraft Server that supports Plugins. I recommend Paper because of its optimizations, but you can also use Bukkit or Spigot. Download paper at https://papermc.io/
+1. You need a Minecraft Server that supports Plugins. I recommend Paper because of its optimizations, but you can also use Bukkit or Spigot. [Download paper](https://papermc.io/)
 You have to join the server at least once before you continue.
 2. Stop the server if it runs currently
-3. Download AdminTools3 from Spigot (https://www.spigotmc.org/resources/admintools.76747/) and place it the plugins folder of the server
+3. [Download AdminTools3 from Spigot](https://www.spigotmc.org/resources/admintools.76747/) and place it the plugins folder of the server
 
 You are done! If you want to configure the plugin as well, follow the "configuring" guid next.
 
