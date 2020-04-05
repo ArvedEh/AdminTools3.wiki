@@ -75,7 +75,9 @@ Simply add this snippet to your onEnable:
     
 This will add all keys in that configuration to the messages list, which means that you can then use the MessageTranslator and its beautiful abilites in any of your modules as well.
 
-## Example Module class
+## Examples
 TestModule: 
-* On hastebin: https://hasteb.in/okojuxaj.java
-* On gist: https://gist.github.com/WeiiswurstDev/1d5ecc88c987b4df8a76287ad5d5e347
+* [hastebin](https://hasteb.in/okojuxaj.java)
+* [gist](https://gist.github.com/WeiiswurstDev/1d5ecc88c987b4df8a76287ad5d5e347)
+AdminTools - TrollAddition (full plugin):
+* [GitHub](https://github.com/WeiiswurstDev/AdminTools-TrollAddition/)
