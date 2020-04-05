@@ -7,7 +7,7 @@ If you don't have a proper file editor, please download a file editor with synta
 * Most basic: Notepad++. It gets the job done, is very lightweight and has almost no features. (simplicity)
 * More advanced: Visual Studio _Code_. It is still considered small and lightweight, but you get a lot more features while still having the option to just open a file instead of creating a project first.
 
-Also make sure that you don't break the YAML formatting. .yml files are very sensitive and can cause errors if you make the slightest mistake. Read this guide if you never used YAML before: https://en.wikipedia.org/wiki/YAML#Syntax
+Also make sure that you don't break the YAML formatting. .yml files are very sensitive and can cause errors if you make the slightest mistake. Read [this guide](https://en.wikipedia.org/wiki/YAML#Syntax) if you never used YAML before: 
 
 Another thing you NEED to look out for when editing config files is to NEVER use TAB!! ALWAYS make 2 Spaces !!! If you use TAB, the plugin crashes on load.
 
@@ -89,7 +89,7 @@ Things to keep in consideration:
 * You can change the prefix in the config.yml
 * Inventory names (invName) may only be up to 32 characters long. Anything beyond 32 will crash the plugin.
 * In itemLore entries, you can use ## to create a new line. Please note that the formatting is lost in the new line, so you have to add a color code at the beginning of each new line.
-* If you have the PlaceholderAPI installed as a plugin on your server, you can use their placeholders in all messages. Read more about the PlaceholderAPI here: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki
+* If you have the PlaceholderAPI installed as a plugin on your server, you can use their placeholders in all messages. Read more about the [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki) here: 
 * In the playerInfo configuration section, there is an entry called "explanationIgnoredByPlugin". As the name and content suggest, this field is purely used in replacement of a comment because the library I use doesnt support comments in the middle of configuration files. If you want to translate the message files for the public, please translate that message as well.
 * Messages in the chatMessages section might also appear in the console.
-* If you translated a file to your language, I would be happy to include it in the plugin! Just message me on the support server (https://discord.gg/YDkQbE7)
+* If you translated a file to your language, I would be happy to include it in the plugin! Just message me on the [support discord server](https://discord.gg/YDkQbE7)
