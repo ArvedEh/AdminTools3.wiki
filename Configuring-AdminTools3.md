@@ -46,6 +46,8 @@ You can find more information about the Adminchat in the "How to use Admintools3
 
     module:
      [modulename]:
+       registerCommands: false
+       showMessageToTarget: false
        cooldown: 0
        aliases:
         - alias1
@@ -53,6 +55,8 @@ You can find more information about the Adminchat in the "How to use Admintools3
 
 This is where you can configure each module individually.
 Every module can have a cooldown (in seconds) until it can be used again, and a list of aliases.
+If registerCommands is not given, the plugin will register the commands on top of other plugins. If you have another plugin to do /kill, and you dont want admintools to override /kill, just set it to true in the kill module.
+If showMessageToTarget is set to false (default is true), AdminTools will not inform the target. This is useful if you dont want the other player to know that you are viewing his inventory (InvSee) etc.
 If no cooldown is given, the plugin assumes it to be 0
 If no aliases are configured, the module only uses its own name.
 
