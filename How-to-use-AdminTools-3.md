@@ -1,3 +1,5 @@
+# The Wiki has been moved to https://admintools3.ks1.xyz/
+
 # How to use Admintools3
 Admintools3 mainly consists of 2 parts: The modules and /pinfo
 
