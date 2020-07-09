@@ -1,3 +1,5 @@
+# The Wiki has been moved to https://admintools3.ks1.xyz/
+
 # What are permissions
 Permissions are the way to control which player can do what. Bukkit/Spigot/Paper only have 2 groups by default: operators and other players.
 If you want to control which player can do what, you will need a permission system (e.g. LuckPerms).
