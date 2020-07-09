@@ -1,3 +1,5 @@
+# The Wiki has been moved to https://admintools3.ks1.xyz/
+
 # How to install
 This guide assumes a basic knowledge of files (downloading, moving, copying, renaming)
 
