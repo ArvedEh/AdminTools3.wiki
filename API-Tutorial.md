@@ -1,3 +1,5 @@
+# The Wiki has been moved to https://admintools3.ks1.xyz/
+
 # Whats an API?
 The API of AdminTools3 can be used by Developers to integrate their plugins into the GUI as modules or add custom modules to the GUI.
 
