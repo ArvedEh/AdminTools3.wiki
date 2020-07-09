@@ -1,3 +1,5 @@
+# The Wiki has been moved to https://admintools3.ks1.xyz/
+
 # Configuration
 **BEFORE** you change anything, **STOP** the server!!! You can start it again once you are done configuring!!!
 
